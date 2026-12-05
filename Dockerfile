@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM php:8.4-apache-trixie AS base
+FROM php:8.6-apache-trixie AS base
 WORKDIR /var/www/html
 # Apply distribution security fixes even when the upstream image predates them.
 RUN apt-get update && apt-get upgrade -y --no-install-recommends \
